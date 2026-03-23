@@ -1,0 +1,70 @@
+name: djamiaa
+description: Student Management System for جمعية العلماء المسلمين الجزائريين
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  
+  # UI
+  google_fonts: ^6.1.0
+  
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  
+  # State Management
+  provider: ^6.1.0
+  
+  # Utilities
+  intl: ^0.20.2
+  
+  # Image
+  image_picker: ^1.0.4
+
+  # PDF Generation
+  pdf: ^3.10.8
+  printing: ^5.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/icon.png"
+  adaptive_icon_background: "#2E7D32"
+  adaptive_icon_foreground: "assets/images/icon.jpg"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/fonts/
+  
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo.ttf
+          weight: 400
+        
+    
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal.ttf
+          weight: 400
+        
